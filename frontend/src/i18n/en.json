@@ -1,0 +1,188 @@
+{
+  "brand": "ClipHarbor",
+  "tagline": "Your personal video saver",
+  "nav": {
+    "home": "Home",
+    "howToUse": "How it works",
+    "faq": "FAQ",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "platforms": "Platforms"
+  },
+  "controls": {
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "language": "اردو",
+    "backHome": "Back to Home",
+    "menu": "Menu"
+  },
+  "hero": {
+    "eyebrow": "Runs on your PC • No ads • No sign-up",
+    "titleLine1": "Save videos and audio",
+    "titleAccent": "in just a few clicks",
+    "subtitle": "Paste a public YouTube, TikTok, Instagram or Facebook link and choose your quality, up to 4K when available.",
+    "inputLabel": "Video URL",
+    "inputPlaceholder": "Paste your video link here",
+    "inputPlaceholderPlatform": "Paste a {{platform}} video link here...",
+    "paste": "Paste",
+    "clear": "Clear",
+    "fetch": "Get video",
+    "fetching": "Analyzing...",
+    "detected": "Detected",
+    "unsupportedHint": "Use an HTTPS link from YouTube, TikTok, Instagram, or Facebook.",
+    "pasteError": "Clipboard permission was blocked. Please press Ctrl+V inside the box."
+  },
+  "platforms": {
+    "supported": "Supported platforms",
+    "sectionTitle": "Supported platforms",
+    "sectionSubtitle": "Public videos you own or have permission to save.",
+    "items": {
+      "youtube": { "name": "YouTube", "desc": "Videos and Shorts, with MP4 and audio options." },
+      "tiktok": { "name": "TikTok", "desc": "Public videos with sound." },
+      "instagram": { "name": "Instagram", "desc": "Public Reels and posts. Some may require login." },
+      "facebook": { "name": "Facebook", "desc": "Public videos and Reels. Some may require login." }
+    }
+  },
+  "preview": {
+    "duration": "Duration",
+    "channel": "Creator",
+    "cached": "Cached",
+    "extractedIn": "Fetched in",
+    "loading": "Fetching video details and available formats..."
+  },
+  "formats": {
+    "title": "Choose quality",
+    "videoTab": "Video",
+    "audioTab": "Audio",
+    "colQuality": "Quality",
+    "colFormat": "Codec",
+    "colSize": "Size",
+    "colAction": "Action",
+    "recommended": "Recommended",
+    "sizeUnavailable": "Unknown",
+    "estimated": "Est.",
+    "mergeNote": "Auto-merged audio",
+    "convertNote": "FFmpeg convert",
+    "downloadRow": "Download",
+    "downloadSelected": "Download selected",
+    "starting": "Starting..."
+  },
+  "job": {
+    "title": "Download progress",
+    "queued": "Queued",
+    "extracting": "Refreshing link",
+    "downloading": "Downloading",
+    "merging": "Merging / converting",
+    "ready": "Ready to save",
+    "cancelled": "Cancelled",
+    "failed": "Failed",
+    "expired": "File expired",
+    "speed": "Speed",
+    "eta": "Time left",
+    "elapsed": "Total time",
+    "cancel": "Cancel",
+    "retry": "Retry",
+    "saveFile": "Save file to PC",
+    "expiresNote": "Temp files auto-delete after 15 minutes."
+  },
+  "recent": {
+    "title": "Recent downloads",
+    "empty": "No downloads saved in this browser yet.",
+    "clearAll": "Clear history",
+    "remove": "Remove",
+    "openSource": "Reuse link"
+  },
+  "stepsSection": {
+    "eyebrow": "Simple workflow",
+    "title": "How it works in 3 steps",
+    "subtitle": "No account and no popups.",
+    "items": [
+      { "step": "01", "title": "Copy the link", "body": "Copy the link of a public video you own or have permission to save." },
+      { "step": "02", "title": "Paste it", "body": "Paste the link and click Get video." },
+      { "step": "03", "title": "Download", "body": "Choose video or audio quality and save it to your device." }
+    ]
+  },
+  "featuresSection": {
+    "eyebrow": "Designed for reliability",
+    "title": "Why ClipHarbor",
+    "items": [
+      { "title": "Real quality options", "body": "You only see qualities the video actually offers." },
+      { "title": "Video with sound", "body": "HD video and audio are combined automatically." },
+      { "title": "Private and simple", "body": "No ads, tracking or account." },
+      { "title": "Optimized downloads", "body": "Faster downloading where the platform supports it." },
+      { "title": "Built-in safety", "body": "Only supported links are accepted, and temporary files are removed automatically." },
+      { "title": "English and Urdu", "body": "Light and dark mode on mobile and desktop." }
+    ]
+  },
+  "health": {
+    "backendOffline": "Backend is not running on http://127.0.0.1:8000. Run start.bat and refresh.",
+    "ffmpegMissing": "FFmpeg is missing. HD merging and MP3 conversion need FFmpeg.",
+    "denoMissing": "Deno runtime is missing. YouTube JS extraction (yt-dlp-ejs) needs Deno >= 2.3.0."
+  },
+  "errors": {
+    "invalid_link": "Please enter a valid HTTPS link from YouTube, TikTok, Instagram, or Facebook.",
+    "unsupported_platform": "This link is not from a supported platform (YouTube, TikTok, Instagram, or Facebook).",
+    "private_content": "This video is private and cannot be downloaded.",
+    "login_required": "This platform requires login or a bot check. ClipHarbor never uses cookies or passwords.",
+    "blocked": "Access was blocked or rate-limited by the platform.",
+    "unavailable": "This video is unavailable, deleted, or region-restricted.",
+    "drm_protected": "This content is DRM-protected and cannot be downloaded.",
+    "too_large": "This file exceeds the 2 GB size limit.",
+    "too_long": "This video exceeds the 3-hour duration limit.",
+    "timeout": "The request timed out. Please try again.",
+    "ffmpeg_missing": "FFmpeg is missing on this PC. Please run setup.bat or install FFmpeg.",
+    "extractor_outdated": "The extractor may be outdated. Please run update.bat to update yt-dlp.",
+    "rate_limited": "Too many requests. Please wait a moment and try again.",
+    "queue_full": "Download queue is full. Please wait for current jobs to finish.",
+    "job_not_found": "Download job was not found or expired.",
+    "file_not_ready": "File is not ready yet.",
+    "file_expired": "This temporary file expired and was automatically deleted.",
+    "format_not_found": "That format is no longer available. Please re-check formats.",
+    "network_error": "Could not reach the local backend on http://127.0.0.1:8000."
+  },
+  "pages": {
+    "howToUse": {
+      "title": "How to use ClipHarbor",
+      "steps": [
+        { "title": "1. Copy a permitted link", "body": "Copy an HTTPS link to a video you own or have permission to save from YouTube, TikTok, Instagram, or Facebook." },
+        { "title": "2. Paste & check formats", "body": "Click Paste (or press Ctrl+V) and press Download. ClipHarbor lists only real streams from the platform." },
+        { "title": "3. Pick quality & download", "body": "1080p MP4 (H.264/AAC) is recommended when available. You can also choose up to 4K, M4A, or MP3." },
+        { "title": "4. Save your file", "body": "Watch live progress, speed, and time left. When ready, click Save file to PC. Temp files auto-delete after 15 minutes." }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        { "q": "Are my links uploaded to a cloud server?", "a": "No ClipHarbor cloud server is used. The app on your PC connects directly to the video platform." },
+        { "q": "Why is 4K missing?", "a": "The video or platform may not offer it." },
+        { "q": "Why does a link fail or ask for login?", "a": "It may be private or restricted, or the platform may be blocking the request." },
+        { "q": "How long are temporary files kept?", "a": "About 15 minutes. Files you save stay on your device." },
+        { "q": "What do the quality labels mean?", "a": "Higher numbers usually mean a sharper picture and a larger file." }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "paragraphs": [
+        "ClipHarbor is a local personal utility designed strictly for saving videos and audio that you own or have explicit permission to download.",
+        "You must respect copyright laws and the terms of service of YouTube, TikTok, Instagram, and Facebook.",
+        "Do not use ClipHarbor for private, paid, age-gated, login-only, or DRM-protected content. Circumvention of access controls or DRM is intentionally unsupported.",
+        "The software is provided as-is without warranties."
+      ]
+    },
+    "privacy": {
+      "title": "Privacy",
+      "paragraphs": [
+        "Zero cloud backend: all requests stay between your browser and your local machine (127.0.0.1).",
+        "No cookies, passwords, analytics, trackers, popups, or advertisements.",
+        "Recent download history is stored only inside your browser's localStorage and can be cleared anytime.",
+        "Temporary media files are stored briefly on your PC and automatically deleted after 15 minutes."
+      ]
+    }
+  },
+  "footer": {
+    "about": "Localhost-only video and audio saver for permitted public links. No ads, no popups, no tracking.",
+    "platformsHeading": "Platforms",
+    "resourcesHeading": "Resources",
+    "disclaimer": "Only download videos you own or have permission to save."
+  }
+}

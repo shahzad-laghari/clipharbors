@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fraunces", "Georgia", "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-urdu: "Noto Sans Arabic", "Segoe UI", "Tahoma", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f7f3ec;
+  --bg-alt: #eee7da;
+  --surface: #ffffff;
+  --surface-subtle: #efe9de;
+  --surface-hover: #faf6ef;
+  --border: #ddd3c3;
+  --border-strong: #c8bba6;
+  --fg: #15262b;
+  --fg-muted: #506066;
+
+  --primary: #b84310;
+  --primary-hover: #983608;
+  --primary-fg: #ffffff;
+  --primary-soft: #f6e7df;
+
+  --footer-bg: #0f3d3e;
+  --footer-fg: #eaf3f1;
+  --footer-muted: #bed4cf;
+  --footer-border: #1e5253;
+  --footer-top-border: #b84310;
+
+  --success: #166534;
+  --success-soft: #eaf4ee;
+  --success-border: #c1decb;
+  --warning: #92400e;
+  --warning-soft: #fdf3e4;
+  --warning-border: #ebd1ab;
+  --danger: #9f1239;
+  --danger-soft: #fcecef;
+  --danger-border: #ebc2cb;
+
+  --shadow-xs: 0 1px 2px rgba(21, 38, 43, 0.05);
+  --shadow-sm: 0 3px 10px rgba(21, 38, 43, 0.08);
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #0f1a1f;
+  --bg-alt: #13232a;
+  --surface: #1c333c;
+  --surface-subtle: #162931;
+  --surface-hover: #234049;
+  --border: #335360;
+  --border-strong: #456c7c;
+  --fg: #f5f1ea;
+  --fg-muted: #bfcccf;
+
+  --primary: #ffa260;
+  --primary-hover: #ffb47e;
+  --primary-fg: #1a1008;
+  --primary-soft: #2e342d;
+
+  --footer-bg: #0a3b3a;
+  --footer-fg: #e6f2ef;
+  --footer-muted: #b6d1cb;
+  --footer-border: #1b5452;
+  --footer-top-border: #ffa260;
+
+  --success: #6ee7b7;
+  --success-soft: #12332c;
+  --success-border: #225a4e;
+  --warning: #fcd34d;
+  --warning-soft: #2f2818;
+  --warning-border: #594a28;
+  --danger: #fda4af;
+  --danger-soft: #351c22;
+  --danger-border: #5e303a;
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.36);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[dir="rtl"] body {
+  font-family: var(--font-urdu);
+  line-height: 1.75;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--fg);
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: clip;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+}
+
+html[dir="rtl"] .font-display {
+  font-family: var(--font-urdu);
+  letter-spacing: 0;
+}
+
+.editorial-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-xs);
+  transition: background-color 170ms ease, border-color 170ms ease;
+}
+
+.editorial-card-hover:hover {
+  background-color: var(--surface-hover);
+  border-color: var(--border-strong);
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(10, 20, 25, 0.72) 0%,
+    rgba(10, 20, 25, 0.62) 48%,
+    rgba(10, 20, 25, 0.84) 100%
+  );
+}
+
+.input-bar {
+  background-color: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  transition: border-color 180ms ease;
+}
+
+.input-bar:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32), 0 0 0 3px rgba(255, 162, 96, 0.32);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.skeleton-block {
+  background-color: var(--surface-subtle);
+  animation: skeleton-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-reveal {
+  animation: reveal-in 190ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .skeleton-block,
+  .animate-reveal {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
